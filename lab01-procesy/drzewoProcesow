@@ -1,0 +1,84 @@
+Proces macierzysty :
+(UID)  : 1000
+(GID)  : 1000
+(PID)  : 4050
+(PPID) : 4042
+(PGID) : 4042
+
+-------------------------
+
+Proces potomny 1 rzedu : 
+(UID)  : 1000
+(GID)  : 1000
+(PID)  : 4051
+(PPID) : 4050
+(PGID) : 4042
+
+
+
+Proces potomny 2 rzedu : 
+(UID)  : 1000
+(GID)  : 1000
+(PID)  : 4053
+(PPID) : 4051
+(PGID) : 4042
+
+Proces potomny 2 rzedu : 
+(UID)  : 1000
+(GID)  : 1000
+(PID)  : 4054
+(PPID) : 4050
+(PGID) : 4042
+
+
+
+Proces potomny 3 rzedu : 
+(UID)  : 1000
+(GID)  : 1000
+(PID)  : 4055
+(PPID) : 4053
+(PGID) : 4042
+
+Proces potomny 3 rzedu : 
+(UID)  : 1000
+(GID)  : 1000
+(PID)  : 4056
+(PPID) : 4051
+(PGID) : 4042
+
+Proces potomny 3 rzedu : 
+(UID)  : 1000
+(GID)  : 1000
+(PID)  : 4057
+(PPID) : 4054
+(PGID) : 4042
+
+Proces potomny 3 rzedu : 
+(UID)  : 1000
+(GID)  : 1000
+(PID)  : 4058
+(PPID) : 4050
+(PGID) : 4042
+
+
+						_______________________________(4050,4042,4042)_________________________________
+						|									       |
+						|									       |
+			________________(4050,4042,4042)_________						________(4051,4050,4042)_________________
+			|					|						|					|
+			|					|						|					|
+		(4050,4042,4042)			(4054,4050,4042)				(4051,4050,4042)			(4053,4051,4042)
+		  /	    \				  /	     \					  /	     \				  /	     \
+		 /	     \				 /	      \					 /	      \				 /	      \
+	(4050,4042,4042)(4058,4050,4042)	(4054,4050,4042)(4057,4054,4042)		(4051,4050,4042)(4056,4051,4042)	(4053,4051,4042)(4055,4053,4042)
+
+
+
+
+
+Ile procesow powstanie przy n-krotnym wywolaniu funkcji fork i dlaczego?
+-procesow bedzie 2^n. Przy kazdym wywolaniu fork() kazdy proces macierzysty tworzy nowy proces potomny wiec dla n=3 bedzie 2^3 procesow (1 macierzysty i 7 potomnych).
+
+
+
+

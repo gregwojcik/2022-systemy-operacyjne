@@ -1,0 +1,37 @@
+############################################################################
+# Autor : Grzegorz Wojcik					23.03.2022 #
+############################################################################
+
+@Zawartosc :
+
+I) Program wypisujacy ID procesu macierzystego oraz procesow potomnych.
+   Skalda sie z dwoch modulow:
+	1 -> procesy_exec.c - program glowny
+	2 -> procesy_print.c - program zwracajacy wynik
+
+II) Program Makefile do kompilacji
+
+----------------------------------------------------------------------------
+
+@Uruchamianie :
+
+Aby uruchomic 1 program nalezy wykonac komende:
+make -r all
+a nastepnie:
+make -r run
+
+----------------------------------------------------------------------------
+
+@Czyszczenie katalogu :
+
+Aby wyczyscic katalog nalezy wykonac komende:
+make clean
+
+----------------------------------------------------------------------------
+
+@Kompresja :
+
+Aby skompresowac katalog do tar-a nalezy wykonac komende:
+make tar
+
+############################################################################

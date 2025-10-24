@@ -1,0 +1,43 @@
+############################################################################
+# Autor : Grzegorz Wojcik					21.04.2022 #
+############################################################################
+
+@Zawartosc :
+
+I) Program realizujacy problem producenta/konsumenta na potokach
+   nienazwanych.
+   Skalda sie z jednego modulu:
+	1 -> potoki.c - program glowny
+
+II) Dwa pliki tekstowe:
+	1 -> dane.txt
+	2 -> kopia.txt
+
+III) Program Makefile do kompilacji
+
+----------------------------------------------------------------------------
+
+@Uruchamianie :
+
+Aby uruchomic 1 program nalezy wykonac komende:
+make -r run
+
+Aby sprawdzic czy powstaly plik jest identyczny do pierwotnego nalezy
+wykonac komende:
+make diff
+
+----------------------------------------------------------------------------
+
+@Czyszczenie katalogu :
+
+Aby wyczyscic katalog nalezy wykonac komende:
+make clean
+
+----------------------------------------------------------------------------
+
+@Kompresja :
+
+Aby skompresowac katalog do tar-a nalezy wykonac komende:
+make tar
+
+############################################################################

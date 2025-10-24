@@ -1,0 +1,57 @@
+############################################################################
+# Autor : Grzegorz Wojcik					 28.04.2022 #
+############################################################################
+
+@Zawartosc :
+
+I) Program realizujacy problem producenta/konsumenta na potokach
+   nazwanych.
+   Skalda sie z trzech modulow:
+	1 -> potokiFifo.c - program glowny
+	2 -> producent.c - program wykonujacy operacje producenta
+	3 -> konsument.c - program wykonujacy operacje konsumenta
+
+II) Dwa pliki tekstowe:
+	1 -> dane.txt
+	2 -> kopia.txt
+
+III) Program Makefile do kompilacji
+
+----------------------------------------------------------------------------
+
+@Uruchamianie :
+
+Aby uruchomic program nalezy wykonac komende:
+make -r main
+
+Aby sprawdzic czy powstaly plik jest identyczny do pierwotnego nalezy
+wykonac komende:
+make diff
+
+-------
+
+Aby uruchomic kolejke FIFO z terminala nalezy wykonac :
+make fifo
+a nastepnie w dwoch roznych terminalach:
+make prdc
+i
+make kons
+
+Aby usunac kolejke FIFO nalezy wykonac :
+make rmfifo
+
+----------------------------------------------------------------------------
+
+@Czyszczenie katalogu :
+
+Aby wyczyscic katalog nalezy wykonac komende:
+make clean
+
+----------------------------------------------------------------------------
+
+@Kompresja :
+
+Aby skompresowac katalog do tar-a nalezy wykonac komende:
+make tar
+
+############################################################################

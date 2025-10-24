@@ -1,0 +1,32 @@
+Grzegorz Wojcik					 16.03.2022
+
+
+*Zawartosc
+
+Makefile
+
+Programy:
+procesy_a.c (program wypisujacy identyfikatory UID, GID, PID, PPID i PGID)
+procesy_b.c (program uzywa funkcji fork() i wait(), wypisuje UID, GID, PID, PPID i PGID dla procesu macierzystego i potomnych)
+procesy_c.c (program uzywa funkcji fork() i sleep(), wypisuje UID, GID, PID, PPID i PGID dla procesu macierzystego i potomnych)
+procesy_d.c (program grupujacy procesy pokoleniami od najstarszych do najmlodszych)
+procesy_e.c (program ustawiajacy dla kazdego PGID wartosc PID danego procesu)
+
+drzewoProcesow.txt (zawiera drzewo do zadania d i odpowiedz do zadania e)
+
+
+* Jak uruchomic programy :
+W terminalu wywolac komende
+make run1 (aby uruchomic pierwszy program: procesy_a)
+make run2 (aby uruchomic drugi program: procesy_b)
+make run3 (aby uruchomic trzeci program: procesy_c)
+make run4 (aby uruchomic czwarty program: procesy_d)
+make run5 (aby uruchomic piaty program: procesy_e)
+
+
+*Aby usunac niepotrzebne pliki nalezy wykonac
+make clean
+
+
+*Aby skompresowac pliki malezy wywolac
+make tar

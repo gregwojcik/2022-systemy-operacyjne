@@ -1,0 +1,38 @@
+############################################################################
+# Autor : Grzegorz Wojcik												 12.05.2022 	#
+############################################################################
+
+@Zawartosc :
+
+I) Program realizujacy problem wzajemnego wykluczania dla semaforow
+   nazwanych.
+   Skalda sie z trzech modulow:
+	1 -> semafory.c - program glowny
+	2 -> wykluczanie.c - program wykonujacy operacje wykluczania dla procesow
+	3 -> SemLib.h, SemLib.c - biblioteka zawierajaca funkcje do powyzszych
+		  programow
+
+II) Program Makefile do kompilacji
+
+----------------------------------------------------------------------------
+
+@Uruchamianie :
+
+Aby uruchomic program nalezy wykonac komende:
+make -r main
+
+----------------------------------------------------------------------------
+
+@Czyszczenie katalogu :
+
+Aby wyczyscic katalog nalezy wykonac komende:
+make clean
+
+----------------------------------------------------------------------------
+
+@Kompresja :
+
+Aby skompresowac katalog do tar-a nalezy wykonac komende:
+make tar
+
+############################################################################

@@ -1,0 +1,47 @@
+############################################################################
+# Autor : Grzegorz Wojcik												 26.05.2022 	#
+############################################################################
+
+@Zawartosc :
+
+I) Program realizujacy problem serwera i klienta z obsluga kolejek
+	komunikatow.
+   Skalda sie z trzech modulow:
+	1 -> serwer.c - program serwer
+	2 -> klient.c - program klient
+	3 -> kolejki_library.h, kolejki_library.c - biblioteka zawierajaca
+		funkcje do powyzszych programow
+
+II) Program Makefile do kompilacji
+
+----------------------------------------------------------------------------
+
+@Uruchamianie :
+
+Aby uruchomic serwer nalezy wykonac komende:
+make serwer
+
+Aby uruchomic klienta nalezy wykonac komende:
+make klient
+
+Aby uruchomic xterm-y:
+make xs
+make xk1
+make xk2
+make xk3
+
+----------------------------------------------------------------------------
+
+@Czyszczenie katalogu :
+
+Aby wyczyscic katalog nalezy wykonac komende:
+make clean
+
+----------------------------------------------------------------------------
+
+@Kompresja :
+
+Aby skompresowac katalog do tar-a nalezy wykonac komende:
+make tar
+
+############################################################################

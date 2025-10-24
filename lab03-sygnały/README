@@ -1,0 +1,71 @@
+############################################################################
+# Autor : Grzegorz Wojcik					07.04.2022 #
+############################################################################
+
+@Zawartosc :
+
+I) Program do obslugi sygnalow. Posiada mozliwosc wykonania (SIG_DFL),
+   ignowowania (SIG_IGN), oraz wlasnej obslugi (signal handler) sygnalu.
+	-> sygnaly_a.c
+
+II) Program wywolujacy program I) jako proces potomny. Przesyla do niego
+    sygnal przez kill()
+	-> sygnaly_b.c (program glowny)
+	-> sygnaly_a (obsluga sygnalow)
+
+III) Program uruchamia program srodkowy, ktory tworzy nowa grupe procesow.
+     Nastepnie tworzy n procesow I) ktore otrzymuja sygnal z programu III).
+     Srodkowy program zwraca status zamkniecia programow I).
+	-> sygnaly_c (program glowny)
+	-> sygnaly_mid
+	-> sygnaly_a (obsluga sygnalow)
+
+IV) Program Makefile do kompilacji
+
+----------------------------------------------------------------------------
+
+@Uruchamianie :
+
+Aby uruchomic I) program nalezy wykonac komende:
+make run1
+parametry wywolania w Makefile to:
+operacja(w -> wlasna obsluga, d -> domyslna obsluga, i -> ignorowanie),
+nr.sygnalu(np: 2 lub 14)
+domyslne parametry to:
+d 2
+
+Aby uruchomic II) program nalezy wykonac komende:
+make run1
+parametry wywolania w Makefile to:
+$(EXEC1)
+operacja(w -> wlasna obsluga, d -> domyslna obsluga, i -> ignorowanie),
+nr.sygnalu(np: 2 lub 14)
+domyslne parametry to:
+$(EXEC1) d 2
+
+Aby uruchomic III) program nalezy wykonac komende:
+make run3
+parametry wywolania w Makefile to:
+$(EXEC1)
+$(EXEC4)
+ilosc programow do wywolania
+operacja(w -> wlasna obsluga, d -> domyslna obsluga, i -> ignorowanie),
+nr.sygnalu(np: 2 lub 14)
+domyslne parametry to:
+$(EXEC1) $(EXEC4) 3 d 2
+
+----------------------------------------------------------------------------
+
+@Czyszczenie katalogu :
+
+Aby wyczyscic katalog nalezy wykonac komende:
+make clean
+
+----------------------------------------------------------------------------
+
+@Kompresja :
+
+Aby skompresowac katalog do tar-a nalezy wykonac komende:
+make tar
+
+############################################################################
